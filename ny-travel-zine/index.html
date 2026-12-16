@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>New York · Travel Zine</title>
+  <meta name="description" content="Travel Zine digital de nuestro viaje a Nueva York, noviembre 2026.">
+  <meta name="theme-color" content="#1a1f33">
+  <meta property="og:title" content="New York · Travel Zine">
+  <meta property="og:description" content="Nuestro viaje a Nueva York, noviembre 2026.">
+  <meta property="og:image" content="img/01-portada.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>New York</h1>
+    <span class="sub">Travel Zine · Noviembre 2026</span>
+  </header>
+
+  <main class="stage-wrap">
+    <div id="stage">
+      <div id="book">
+        <!-- Páginas en orden. Para reordenar, mové los bloques. -->
+        <div class="page" data-density="hard"><img src="img/01-portada.webp" alt="Portada: Estatua de la Libertad, New York Travel Zine, noviembre 2026" draggable="false"></div>
+        <div class="page"><img src="img/02-mapa.webp" alt="Mapa de Manhattan con Benja, Teo, Nico y Rena" draggable="false" loading="eager"></div>
+        <div class="page"><img src="img/03-grilla.webp" alt="Seis fotos: skyline, Central Park, museo, Joe's Pizza y St. Patrick's" draggable="false"></div>
+        <div class="page"><img src="img/04-atardecer.webp" alt="Collage sobre el atardecer en el Empire State" draggable="false"></div>
+        <div class="page"><img src="img/05-polaroids.webp" alt="Polaroids del viaje: subte, Brooklyn Bridge y Little Island" draggable="false"></div>
+        <div class="page"><img src="img/06-comida.webp" alt="Collage de comida y objetos de Nueva York" draggable="false"></div>
+        <div class="page"><img src="img/07-estatua.webp" alt="Fotos con la Estatua de la Libertad" draggable="false"></div>
+        <div class="page" data-density="hard"><img src="img/08-texto.webp" alt="Crónica del viaje día por día" draggable="false"></div>
+      </div>
+    </div>
+    <p class="hint" id="hint">Deslizá, tocá los bordes o usá las flechas ← →</p>
+  </main>
+
+  <nav class="controls" aria-label="Navegación de la revista">
+    <button id="first" aria-label="Ir a la portada" title="Portada">⏮</button>
+    <button id="prev" aria-label="Página anterior">‹</button>
+    <span id="counter" aria-live="polite">Portada</span>
+    <button id="next" aria-label="Página siguiente">›</button>
+    <button id="full" aria-label="Pantalla completa" title="Pantalla completa">⛶</button>
+  </nav>
+
+  <script src="js/page-flip.browser.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
